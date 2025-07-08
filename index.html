@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <!-- Favicon emoji 💻 -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
+    />
+
+    <!-- Tailwind CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        transition: background 0.3s, color 0.3s;
+      }
+      body.light {
+        background: linear-gradient(to right, #e0f7fa, #ffffff);
+        color: #111;
+      }
+      body.dark {
+        background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+        color: white;
+      }
+      .glow {
+        text-shadow: 0 0 10px #00f0ff;
+      }
+      a:hover span {
+        text-shadow: 0 0 8px #00ff88;
+      }
+      .highlight {
+        background: linear-gradient(120deg, #00f0ff, #00ffa2);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden dark">
+    <!-- Hero Section -->
+    <section
+      class="min-h-screen flex items-center justify-center flex-col text-center px-6"
+      data-aos="fade-up"
+    >
+      <h1 class="text-5xl md:text-7xl font-bold glow mb-4">
+        <span class="highlight" id="typewriter"></span>
+      </h1>
+      <p class="text-xl md:text-2xl mt-2 max-w-xl">
+        Creative Developer & Designer, turning ideas into reality
+      </p>
+      <div class="mt-6 flex flex-wrap justify-center gap-4">
+        <a
+          id="seeWorkBtn"
+          href="#projects"
+          class="bg-black text-white dark:bg-white dark:text-black border-2 border-white dark:border-gray-300 px-6 py-2 rounded-full transition-all duration-500 ease-in-out transform hover:scale-105 hover:bg-white hover:text-black dark:hover:bg-black dark:hover:text-white hover:ring-2"
+        >
+          See My Work
+        </a>
+
+        <a
+          id="contactBtn"
+          href="#contact"
+          class="bg-black text-white dark:bg-white dark:text-black border-2 border-white dark:border-gray-300 px-6 py-2 rounded-full transition-all duration-500 ease-in-out transform hover:scale-105 hover:bg-white hover:text-black dark:hover:bg-black dark:hover:text-white hover:ring-2"
+        >
+          Contact Me
+        </a>
+
+        <button
+          onclick="toggleDarkMode()"
+          class="text-sm bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-full transition-all duration-300 transform hover:scale-105"
+        >
+          Toggle Theme
+        </button>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section
+      id="about"
+      class="py-20 px-6 max-w-4xl mx-auto"
+      data-aos="fade-right"
+    >
+      <h2 class="text-4xl font-semibold mb-4">About Me</h2>
+      <p class="text-lg">
+        I'm passionate about building beautiful, functional websites and apps
+        that help people solve real-world problems. I blend aesthetics and
+        logic, with a strong focus on UX and animations.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section
+      id="skills"
+      class="py-20 px-6 max-w-5xl mx-auto"
+      data-aos="zoom-in"
+    >
+      <h2 class="text-4xl font-semibold mb-8 text-center">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <i data-lucide="code" class="mx-auto mb-2 w-8 h-8"></i> HTML/CSS
+        </div>
+        <div>
+          <i data-lucide="zap" class="mx-auto mb-2 w-8 h-8"></i> JavaScript
+        </div>
+        <div>
+          <i data-lucide="layout-dashboard" class="mx-auto mb-2 w-8 h-8"></i>
+          UI/UX
+        </div>
+        <div>
+          <i data-lucide="terminal" class="mx-auto mb-2 w-8 h-8"></i> Git
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section
+      id="projects"
+      class="py-20 px-6 max-w-5xl mx-auto"
+      data-aos="fade-up"
+    >
+      <h2 class="text-4xl font-semibold mb-8 text-center">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div
+          class="bg-white text-black dark:bg-gray-900 dark:text-white p-4 rounded-xl shadow-lg"
+        >
+          <h3 class="text-xl font-bold">MyWebsite</h3>
+          <p class="text-sm mt-2">
+            A clean and fast personal website built with Tailwind CSS and AOS.
+          </p>
+        </div>
+        <div
+          class="bg-white text-black dark:bg-gray-900 dark:text-white p-4 rounded-xl shadow-lg"
+        >
+          <h3 class="text-xl font-bold">Task App</h3>
+          <p class="text-sm mt-2">
+            A minimal task management app with real-time sync.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 text-center" data-aos="fade-up">
+      <h2 class="text-4xl font-semibold mb-4">Get in Touch</h2>
+      <p class="mb-8">Want to work together or just say hi? Let's connect!</p>
+      <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+        <a
+          href="https://wa.me/6285779161268"
+          target="_blank"
+          class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full transition-all transform hover:scale-105"
+        >
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a
+          href="https://www.instagram.com/danielaj012"
+          target="_blank"
+          class="inline-flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full transition-all transform hover:scale-105"
+        >
+          <i data-lucide="instagram" class="w-5 h-5"></i>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-sm opacity-60">
+      &copy; 2025 Daniel AJ. All rights reserved.
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@2.18.0/dist/core.js"></script>
+    <script>
+      AOS.init();
+      lucide.createIcons();
+
+      // Theme toggle + persist
+      function toggleDarkMode() {
+        const isDark = document.body.classList.contains("dark");
+        document.body.classList.toggle("dark", !isDark);
+        document.body.classList.toggle("light", isDark);
+        localStorage.theme = !isDark ? "dark" : "light";
+      }
+
+      // Load saved theme
+      window.addEventListener("DOMContentLoaded", () => {
+        const theme = localStorage.theme || "light";
+        document.body.classList.add(theme);
+      });
+
+      // Typewriter animation
+      const typewriter = new Typewriter(document.getElementById("typewriter"), {
+        loop: true,
+        delay: 50,
+      });
+
+      typewriter
+        .typeString("Hi, I'm <strong>Daniel</strong>")
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString("Front-End Developer")
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString("Creative Coder")
+        .pauseFor(1500)
+        .deleteAll()
+        .start();
+    </script>
+  </body>
+</html>
