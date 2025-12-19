@@ -1,226 +1,207 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Daniel AJ | Roblox Developer</title>
 
-    <!-- Favicon emoji 💻 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
-    />
-
-    <!-- Tailwind CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap"
       rel="stylesheet"
     />
 
-    <!-- AOS Animation -->
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <style>
-      body {
-        font-family: "Poppins", sans-serif;
-        transition: background 0.3s, color 0.3s;
-      }
-      body.light {
-        background: linear-gradient(to right, #e0f7fa, #ffffff);
-        color: #111;
-      }
-      body.dark {
-        background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
-        color: white;
-      }
-      .glow {
-        text-shadow: 0 0 10px #00f0ff;
-      }
-      a:hover span {
-        text-shadow: 0 0 8px #00ff88;
-      }
-      .highlight {
-        background: linear-gradient(120deg, #00f0ff, #00ffa2);
-        background-clip: text;
-        -webkit-background-clip: text;
-        color: transparent;
-      }
-    </style>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-
-  <body class="overflow-x-hidden dark">
-    <!-- Hero Section -->
-    <section
-      class="min-h-screen flex items-center justify-center flex-col text-center px-6"
-      data-aos="fade-up"
-    >
-      <h1 class="text-5xl md:text-7xl font-bold glow mb-4">
-        <span class="highlight" id="typewriter"></span>
-      </h1>
-      <p class="text-xl md:text-2xl mt-2 max-w-xl">
-        Creative Developer & Designer, turning ideas into reality
-      </p>
-      <div class="mt-6 flex flex-wrap justify-center gap-4">
+  <body>
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="reveal">Roblox & Fullstack Web Developer</h1>
+        <p class="reveal delay">
+          2+ Years Building Scalable Roblox Game Systems & Modern Fullstack Web
+          Applications
+        </p>
         <a
-          id="seeWorkBtn"
-          href="#projects"
-          class="bg-black text-white dark:bg-white dark:text-black border-2 border-white dark:border-gray-300 px-6 py-2 rounded-full transition-all duration-500 ease-in-out transform hover:scale-105 hover:bg-white hover:text-black dark:hover:bg-black dark:hover:text-white hover:ring-2"
+          href="https://discord.com/users/1289443682747023420"
+          target="_blank"
+          class="cta reveal delay-2"
+          >Contact via Discord</a
         >
-          See My Work
-        </a>
-
-        <a
-          id="contactBtn"
-          href="#contact"
-          class="bg-black text-white dark:bg-white dark:text-black border-2 border-white dark:border-gray-300 px-6 py-2 rounded-full transition-all duration-500 ease-in-out transform hover:scale-105 hover:bg-white hover:text-black dark:hover:bg-black dark:hover:text-white hover:ring-2"
-        >
-          Contact Me
-        </a>
-
-        <button
-          onclick="toggleDarkMode()"
-          class="text-sm bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-full transition-all duration-300 transform hover:scale-105"
-        >
-          Toggle Theme
-        </button>
       </div>
-    </section>
+    </header>
 
-    <!-- About Section -->
-    <section
-      id="about"
-      class="py-20 px-6 max-w-4xl mx-auto"
-      data-aos="fade-right"
-    >
-      <h2 class="text-4xl font-semibold mb-4">About Me</h2>
-      <p class="text-lg">
-        I'm passionate about building beautiful, functional websites and apps
-        that help people solve real-world problems. I blend aesthetics and
-        logic, with a strong focus on UX and animations.
+    <!-- ABOUT -->
+    <section class="section">
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="about-text reveal delay">
+        I specialize in Roblox Lua scripting with a strong focus on clean
+        architecture, performance, and gameplay depth. Over the past 2+ years, I
+        have built systems that scale — not just scripts that work.
       </p>
     </section>
 
-    <!-- Skills Section -->
-    <section
-      id="skills"
-      class="py-20 px-6 max-w-5xl mx-auto"
-      data-aos="zoom-in"
-    >
-      <h2 class="text-4xl font-semibold mb-8 text-center">Skills</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-        <div>
-          <i data-lucide="code" class="mx-auto mb-2 w-8 h-8"></i> HTML/CSS
-        </div>
-        <div>
-          <i data-lucide="zap" class="mx-auto mb-2 w-8 h-8"></i> JavaScript
-        </div>
-        <div>
-          <i data-lucide="layout-dashboard" class="mx-auto mb-2 w-8 h-8"></i>
-          UI/UX
-        </div>
-        <div>
-          <i data-lucide="terminal" class="mx-auto mb-2 w-8 h-8"></i> Git
-        </div>
+    <!-- SKILLS -->
+    <section class="section dark">
+      <h2 class="section-title reveal">Core Expertise</h2>
+      <div class="skills">
+        <span class="reveal">Roblox Lua</span>
+        <span class="reveal delay">ModuleScript Architecture</span>
+        <span class="reveal delay-2">Inventory & UI Systems</span>
+        <span class="reveal">Tycoon & Economy Logic</span>
+        <span class="reveal delay">NPC AI & Pathfinding</span>
+        <span class="reveal delay-2">DataStore & Persistence</span>
+        <span class="reveal">Optimization & Security</span>
+        <span class="reveal">Frontend Development (HTML, CSS, JS)</span>
+        <span class="reveal delay">Backend Development</span>
+        <span class="reveal delay-2">API & Database Integration</span>
+        <span class="reveal">Authentication & Dashboard Systems</span>
+        <span class="reveal delay">Responsive & Animated UI</span>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section
-      id="projects"
-      class="py-20 px-6 max-w-5xl mx-auto"
-      data-aos="fade-up"
-    >
-      <h2 class="text-4xl font-semibold mb-8 text-center">Projects</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div
-          class="bg-white text-black dark:bg-gray-900 dark:text-white p-4 rounded-xl shadow-lg"
-        >
-          <h3 class="text-xl font-bold">MyWebsite</h3>
-          <p class="text-sm mt-2">
-            A clean and fast personal website built with Tailwind CSS and AOS.
+    <!-- PROJECTS -->
+    <section class="section">
+      <h2 class="section-title reveal">Highlighted Projects (Roblox & Web)</h2>
+
+      <div class="projects cinematic">
+        <div class="project-card reveal">
+          <span class="badge">CASE STUDY</span>
+          <h3>Advanced Inventory System</h3>
+          <p class="meta">Roblox Lua · UI · DataStore · Security</p>
+          <p>
+            Designed a fully modular inventory system with drag & drop UI,
+            rarity tiers, server-authoritative validation, and persistent player
+            data. Built to handle thousands of concurrent players safely.
           </p>
         </div>
-        <div
-          class="bg-white text-black dark:bg-gray-900 dark:text-white p-4 rounded-xl shadow-lg"
-        >
-          <h3 class="text-xl font-bold">Task App</h3>
-          <p class="text-sm mt-2">
-            A minimal task management app with real-time sync.
+
+        <div class="project-card reveal delay">
+          <span class="badge">CORE SYSTEM</span>
+          <h3>Tycoon Game Framework</h3>
+          <p class="meta">Economy · Progression · Modular Architecture</p>
+          <p>
+            Created a scalable tycoon core supporting upgrades, rebirth logic,
+            dynamic pricing, and expandable content without rewriting core
+            logic.
+          </p>
+        </div>
+
+        <div class="project-card reveal delay-2">
+          <span class="badge">GAMEPLAY</span>
+          <h3>Vehicle & Physics System</h3>
+          <p class="meta">Physics · Networking · Optimization</p>
+          <p>
+            Implemented physics-based vehicles with network ownership handling,
+            smooth input response, and latency-aware synchronization optimized
+            for multiplayer gameplay.
+          </p>
+        </div>
+
+        <div class="project-card reveal">
+          <span class="badge">AI SYSTEM</span>
+          <h3>NPC AI & World Logic</h3>
+          <p class="meta">State Machine · Pathfinding · Performance</p>
+          <p>
+            Developed intelligent NPC behavior using finite state machines,
+            pathfinding services, and safe looping patterns to maintain
+            performance under heavy load.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 px-6 text-center" data-aos="fade-up">
-      <h2 class="text-4xl font-semibold mb-4">Get in Touch</h2>
-      <p class="mb-8">Want to work together or just say hi? Let's connect!</p>
-      <div class="flex flex-col md:flex-row items-center justify-center gap-4">
-        <a
-          href="https://wa.me/6285779161268"
-          target="_blank"
-          class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full transition-all transform hover:scale-105"
-        >
-          <i data-lucide="message-circle" class="w-5 h-5"></i>
-          <span>WhatsApp</span>
-        </a>
-        <a
-          href="https://www.instagram.com/danielaj012"
-          target="_blank"
-          class="inline-flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full transition-all transform hover:scale-105"
-        >
-          <i data-lucide="instagram" class="w-5 h-5"></i>
-          <span>Instagram</span>
-        </a>
+    <!-- EXPERIENCE -->
+    <section class="section dark">
+      <h2 class="section-title reveal">Experience Timeline</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <h4>2023 – Present</h4>
+          <p>
+            Roblox Game Scripter — building production-ready systems, UI logic,
+            and scalable game mechanics.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal delay">
+          <h4>System Focus</h4>
+          <p>
+            Inventory, economy, AI behavior, vehicles, datastore persistence,
+            and performance optimization.
+          </p>
+        </div>
+
+        <div class="timeline-item reveal delay-2">
+          <h4>Mindset</h4>
+          <p>
+            Engineering-first approach: clean architecture, security, and
+            long-term maintainability.
+          </p>
+        </div>
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="text-center py-6 text-sm opacity-60">
-      &copy; 2025 Daniel AJ. All rights reserved.
-    </footer>
+    <!-- CTA -->
+    <!-- HIRE ME -->
+    <section class="section hire cinematic">
+      <div class="hire-header reveal">
+        <h2>Roblox Systems Developer for Scalable Games</h2>
+        <p>
+          I collaborate with studios and serious creators to build
+          <strong
+            >clean, performant, and long-term scalable Roblox systems</strong
+          >. No shortcuts. No messy scripts.
+        </p>
+      </div>
 
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script src="https://unpkg.com/typewriter-effect@2.18.0/dist/core.js"></script>
-    <script>
-      AOS.init();
-      lucide.createIcons();
+      <div class="hire-layout">
+        <!-- LEFT -->
+        <div class="hire-block reveal">
+          <h3>What I Build</h3>
+          <ul>
+            <li>Game system architecture</li>
+            <li>Inventory, economy & progression</li>
+            <li>NPC AI & gameplay logic</li>
+            <li>Server-authoritative systems</li>
+            <li>Bug fixing & performance optimization</li>
+            <li>Project refactor & system cleanup</li>
+          </ul>
+        </div>
 
-      // Theme toggle + persist
-      function toggleDarkMode() {
-        const isDark = document.body.classList.contains("dark");
-        document.body.classList.toggle("dark", !isDark);
-        document.body.classList.toggle("light", isDark);
-        localStorage.theme = !isDark ? "dark" : "light";
-      }
+        <!-- RIGHT -->
+        <div class="hire-block secondary reveal delay">
+          <h3>Best Fit For</h3>
+          <ul>
+            <li>Long-term Roblox projects</li>
+            <li>Studios & serious teams</li>
+            <li>Games targeting <strong>1K+ players</strong></li>
+            <li>Developers needing system-level help</li>
+          </ul>
+        </div>
+      </div>
 
-      // Load saved theme
-      window.addEventListener("DOMContentLoaded", () => {
-        const theme = localStorage.theme || "light";
-        document.body.classList.add(theme);
-      });
+      <!-- WORKFLOW STRIP -->
+      <div class="workflow reveal delay-2">
+        <span>Clean & Modular Code</span>
+        <span>Server-Authoritative</span>
+        <span>Performance-First</span>
+        <span>Clear Communication</span>
+      </div>
 
-      // Typewriter animation
-      const typewriter = new Typewriter(document.getElementById("typewriter"), {
-        loop: true,
-        delay: 50,
-      });
+      <a
+        href="https://discord.com/users/1289443682747023420"
+        target="_blank"
+        class="cta strong reveal delay-2"
+      >
+        Discuss Your Project on Discord
+      </a>
+    </section>
 
-      typewriter
-        .typeString("Hi, I'm <strong>Daniel</strong>")
-        .pauseFor(1500)
-        .deleteAll()
-        .typeString("Front-End Developer")
-        .pauseFor(1500)
-        .deleteAll()
-        .typeString("Creative Coder")
-        .pauseFor(1500)
-        .deleteAll()
-        .start();
-    </script>
+    <footer>© 2025 Daniel AJ — Roblox Development & Game Systems</footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
